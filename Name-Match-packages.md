@@ -1,5 +1,8 @@
 Python:
-1. Company-Name-Standardization
+1.
+https://github.com/psolin/cleanco/blob/master/tests/companies.csv
+
+2. Company-Name-Standardization
 
 https://github.com/sachinchaturvedi93/Company-Name-Standardization/blob/master/copyright.py
 
