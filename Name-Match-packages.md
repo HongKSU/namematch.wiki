@@ -1,5 +1,6 @@
 Python:
-1.
+1.https://github.com/PatentsView/PatentsProcessor/blob/master/lib/nber_substitutions.json
+2. https://drive.google.com/drive/folders/1XwChJqkZ1nROmQW6PAmNo38f3vNIu0S_
 https://github.com/psolin/cleanco/blob/master/tests/companies.csv
 
 2. Company-Name-Standardization
